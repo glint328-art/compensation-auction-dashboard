@@ -229,5 +229,30 @@
     "officialUrl": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=568436",
     "checkedAt": "2026-12-30",
     "parcelNote": "경매 감정평가 요항표에 공공주택지구 표기. 보상조서와 개별 편입 면적 대조 필요."
+  },
+  {
+    "id": "uiwang-gunpo-ansan",
+    "name": "의왕군포안산 공공주택지구",
+    "type": "공공주택지구",
+    "operator": "경기도 · LH · GH · 안산도시공사 · 군포도시공사",
+    "location": "의왕·군포·안산시 상록구 건건동 및 사사동 일원",
+    "stage": "지정 변경 1차 및 보상계획 공고",
+    "summary": "국토부 2026-786호로 12월 23일 지정 변경. 12월 31일 보상계획 공고. 열람·이의신청은 2027년 1월 14일까지, 보상 착수는 2027년 5월 이후 예정. 사사동 112-27은 LH 담당.",
+    "officialUrl": "https://www.guro.go.kr/www/selectBbsNttView.do?bbsNo=662&key=1790&nttNo=243279",
+    "parcelSourceUrl": "https://www.guro.go.kr/www/downloadBbsFile.do?atchmnflNo=359056&bbsNo=662&nttNo=243279&&pageUnit=10&key=1790&pageIndex=1",
+    "designationUrl": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=649386",
+    "parcelNote": "조서 7~22쪽 6,257필지. 괄호 안은 분할 전 지번. 면적과 지급 여부는 별도 확인.",
+    "checkedAt": "2026-12-31",
+    "compensationSchedule": "2027년 5월 이후 예정 · 개별 통보"
+  },
+  {
+    "id": "gimpo-hangang2",
+    "name": "김포한강2 공공주택지구",
+    "type": "공공주택지구",
+    "location": "경기도 김포시",
+    "stage": "지구 지정 고시 확인",
+    "summary": "국토교통부 고시 제2024-405호. 석모리 경매 물건은 공공주택지구 표기가 있어 조사 중이며 개별 사업명과 편입면적은 조서 대조 전.",
+    "officialUrl": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?chrgorg=&enddt=&geul_yn=&gihyung_yn=&gosino=&mobile_yn=&pageNo=1524&prj_cat_cd=&prj_nm=&selSggCd=&select2=&select_3=&seq=627002&silsi_yn=Y&startdt=&zonenm=",
+    "checkedAt": "2026-12-31"
   }
 ]
