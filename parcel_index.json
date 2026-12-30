@@ -426,6 +426,28 @@
       "documentReview": "미검토",
       "paymentReview": "협의·지급·공탁·수용개시·권리 이전 미확인",
       "sourceNote": "건물 3개 동 및 도로 포함 일괄매각. 법원 마감시각 미확인."
+    },
+    {
+      "kind": "경매",
+      "court": "서울중앙지방법원",
+      "caseNo": "2025타경104137",
+      "itemNo": "1",
+      "address": "서울특별시 서초구 신원동 산22-1",
+      "parcels": [
+        "서울특별시 서초구 신원동 산22-1"
+      ],
+      "bidDate": "2027-01-13",
+      "auctionTime": "10:00 기일 · 마감 미확인",
+      "close": null,
+      "status": "진행",
+      "appraisal": 1395654000,
+      "minimum": 893218500,
+      "failedCount": 2,
+      "sourceUrl": "https://www.linkro.co/auctions/7896aa0a-26f2-4ae8-b931-087b88b7bcfd",
+      "checked": "2026-12-31",
+      "paymentReview": "협의·지급·공탁·수용개시·권리 이전 미확인",
+      "documentReview": "미검토",
+      "sourceNote": "서울서리풀1 공고 지번 불일치. 다른 사업은 별도 확인."
     }
   ],
   "history": [
