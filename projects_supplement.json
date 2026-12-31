@@ -227,8 +227,8 @@
     "stage": "지구지정 고시 확인",
     "summary": "광산구 산정동 일원 공공주택 공급 사업. 국토교통부 고시 제2023-437호에서 지구 지정 및 지형도면 확인 가능.",
     "officialUrl": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?seq=568436",
-    "checkedAt": "2026-12-30",
-    "parcelNote": "경매 감정평가 요항표에 공공주택지구 표기. 보상조서와 개별 편입 면적 대조 필요."
+    "checkedAt": "2027-01-01",
+    "parcelNote": "산정동 568과 666-9의 공개 감정평가 요약에 공공주택지구(2023.07.21) 표기. 국토부 제2023-437호 고시일과 일치하나 개별 세목·편입면적·보상 여부 미확인."
   },
   {
     "id": "uiwang-gunpo-ansan",
@@ -251,8 +251,9 @@
     "type": "공공주택지구",
     "location": "경기도 김포시",
     "stage": "지구 지정 고시 확인",
-    "summary": "국토교통부 고시 제2024-405호. 석모리 경매 물건은 공공주택지구 표기가 있어 조사 중이며 개별 사업명과 편입면적은 조서 대조 전.",
+    "summary": "국토교통부 고시 제2024-405호. 석모리 479-16·479-19·479-20의 경매 감정평가 요약에 김포한강2 공공주택지구 명시.",
     "officialUrl": "https://www.eum.go.kr/web/gs/gv/gvGosiDet.jsp?chrgorg=&enddt=&geul_yn=&gihyung_yn=&gosino=&mobile_yn=&pageNo=1524&prj_cat_cd=&prj_nm=&selSggCd=&select2=&select_3=&seq=627002&silsi_yn=Y&startdt=&zonenm=",
-    "checkedAt": "2026-12-31"
+    "checkedAt": "2027-01-01",
+    "parcelNote": "최신 토지세목과 분할 이력, 필지별 편입면적 및 보상·공탁 미확인."
   }
 ]
