@@ -20,9 +20,9 @@ let [area,lot]=key(a),hits=index.get(area+' '+lot)||[]
 if(!hits.length){rows.push({x,a,active,tag:!area?'주소 검토':areas.has(area)?'등록 지번 불일치':'대조자료 없음'});continue}
 for(let {g,prior} of hits){
 let areaIn=g.included?.[lot],whole=g.total?.[lot],right=g.rights?.[lot],range=areaIn>0&&whole>=areaIn?(whole===areaIn?'전부편입':'일부편입'):'면적 확인 필요'
-let tag=g.historic?'과거 고시':prior?'분할 전 확인':right?right:'공고 지번 일치'
+let tag=g.historic?'과거 고시':g.provisional?'의견청취 단계':prior?'분할 전 확인':right?right:'공고 지번 일치'
 let hidden=tag==='공고 지번 일치'&&x.documentReview==='관련 기재 없음'&&x.reviewSources?.length>0
-rows.push({x,a,g,active,tag,hidden,detail:prior?'분할 이력 확인 필요':(areaIn?areaIn+'㎡ · ':'')+(right||range)})
+rows.push({x,a,g,active,tag,hidden,detail:g.provisional?'조서상 편입 '+areaIn+'㎡ / 공부 '+whole+'㎡ · '+range+' 예정 · 확정 전':prior?'분할 이력 확인 필요':(areaIn?areaIn+'㎡ · ':'')+(right||range)})
 }}
 }return {rows,count}}
 const $=id=>document.getElementById(id),e=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),link=(url,title)=>/^https:\/\//.test(url)?'<a target="_blank" rel="noopener noreferrer" href="'+e(url)+'">'+e(title)+' ↗</a>　':''
